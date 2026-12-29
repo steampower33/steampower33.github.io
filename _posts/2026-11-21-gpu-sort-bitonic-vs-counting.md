@@ -184,3 +184,10 @@ g_RW_SortedIndices[g_CellStart[info.x] + info.y] = i;
 - **PrefixSumBlock은 Thread 하나가 직렬로 더합니다.** Group 합계를 Shared Memory 2,048칸에 올려 처리하므로, 지금 구조로는 $$ K \le 2048 \times 1024 = 2^{21} $$ 까지만 다룰 수 있습니다. 128³이 정확히 이 한계입니다.
 - **같은 Cell 안의 순서가 비결정적입니다.** 결과가 Bitwise로 재현되어야 하는 경우에는 맞지 않습니다.
 - 측정은 한 장면에서 PIX로 몇 번 잰 값이라, 실행마다 수 % 정도의 차이가 있습니다.
+
+## 함께 보기
+
+브라우저에서 직접 움직여 볼 수 있는 [WebGPU 갤러리](https://steampower33.github.io/gallery/)의 장들입니다. Prefix Sum과 이웃 탐색을 그림으로 단계마다 따라갈 수 있습니다.
+
+- [GPU 정렬](https://steampower33.github.io/gallery/#/works/gpu-sort): Prefix Sum, 세어 담기(Counting Sort), 낮은 자리부터 정렬하는 Radix Sort
+- [입자로 만드는 물](https://steampower33.github.io/gallery/#/works/particle-water): 이 글의 정렬을 이웃 탐색에 쓰는 PBF 유체
