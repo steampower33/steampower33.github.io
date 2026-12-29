@@ -1,4 +1,5 @@
 # 홈 화면에 보이는 프로젝트 목록. 위에 있을수록 먼저 보인다.
+# hidden: true 를 넣으면 홈에서 빠진다 (내용은 남겨 둔다)
 # youtube: 메인 영상 ID (썸네일과 인라인 재생에 쓰인다)
 # 수치는 각 저장소 README / Notion Write-up 에 적힌 측정값과 조건을 그대로 따른다.
 
@@ -53,6 +54,7 @@
       icon: fas fa-file-lines
 
 - id: xpbd-cloth
+  hidden: true
   title: GPU XPBD Cloth Simulation
   api: Vulkan
   tech: [C++, Vulkan, GLSL, Compute Shader]
